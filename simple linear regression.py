@@ -7,6 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1aFqdj8KMcXGKs_INE4ldLsUV5f_9eOLP
 """
 
+#単回帰分析のコード
 x = [2.2,4.1,5.5,1.9,3.4,2.6,4.2,3.7,4.9,3.2]
 y = [71,81,86,72,77,73,80,81,85,74]
 
